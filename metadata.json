@@ -1,0 +1,8 @@
+{
+  "name": "Yash Voice Chat Room",
+  "description": "A social voice chat application featuring multi-user audio rooms, PK battles, social feeds, and gifting systems.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
